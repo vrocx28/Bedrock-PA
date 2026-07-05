@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ask Vaibhav</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Ask Vaibhav</h1>
+    <p class="subtitle">A RAG chatbot answering questions about my background, skills, and projects — backed by AWS Bedrock.</p>
+
+    <form id="ask-form">
+      <textarea id="question" placeholder="e.g. What's Vaibhav's experience with Kubernetes?" rows="3" maxlength="500"></textarea>
+      <button type="submit" id="submit-btn">Ask</button>
+    </form>
+
+    <div id="answer-box" class="answer-box hidden"></div>
+    <p id="error-box" class="error-box hidden"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
